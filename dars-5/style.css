@@ -1,0 +1,220 @@
+div h1 {
+    color: rgb(0, 0, 0);
+}
+    
+div {
+    border: 1px solid #000;
+    width: 300px;
+    background-color: rgb(242, 247, 242);
+}
+.facebook{
+    border: 1px solid #000;
+    width: 50;
+    background-color: white;
+}
+.google{
+   border: 1px solid #000;
+    width: 50;
+    background-color: white; 
+}
+
+
+
+
+.td_2 {
+    color: aqua;
+    background-color: blueviolet;
+}
+.td_3 {
+    color: red;
+    background-color: blue;
+}
+.td_4 {
+    color: aqua;
+    background-color: blueviolet;
+}
+.td_5 {
+    color: blueviolet;
+    background-color: yellow;
+}
+.td_6{
+    color:black;
+    background-color: red;
+}
+.td_7{
+    color: black;
+    background-color: green;
+}
+.td_8{
+    color: black;
+    background-color: blue;
+}
+.td_9{
+    color: blue;
+    background-color: yellow;
+}
+.td_10{
+    color: #000;
+    background-color: aqua;
+}
+.td_11{
+    color: #000;
+    background-color: red;
+}
+.td_12{
+    color: black;
+    background-color: white;
+}
+.td_13{
+    color: #000;
+    background-color: blueviolet;
+}
+.td_14{
+    color: #000;
+    background-color: yellow;
+}
+.td_15{
+    color: #000;
+    background-color: blue;
+}
+.td_16{
+    color: blue;
+    background-color: red;
+}
+.td_17{
+    color: aliceblue;
+    background-color: black;
+}
+.td_18 {
+    color: aqua;
+    background-color: blueviolet;
+}
+.td_20 {
+    color: red;
+    background-color: blue;
+}
+.td_21 {
+    color: aqua;
+    background-color: blueviolet;
+}
+.td_22 {
+    color: blueviolet;
+    background-color: yellow;
+}
+.td_23{
+    color:black;
+    background-color: red;
+}
+.td_24{
+    color: black;
+    background-color: green;
+}
+.td_37{
+    color: black;
+    background-color: blue;
+}
+.td_26{
+    color: blue;
+    background-color: yellow;
+}
+.td_27{
+    color: #000;
+    background-color: aqua;
+}
+.td_28{
+    color: #000;
+    background-color: red;
+}
+.td_29{
+    color: black;
+    background-color: white;
+}
+.td_30{
+    color: #000;
+    background-color: blueviolet;
+}
+.td_31{
+    color: #000;
+    background-color: yellow;
+}
+.td_32{
+    color: #000;
+    background-color: blue;
+}
+.td_33{
+    color: blue;
+    background-color: red;
+}
+.td_36{
+    color: aliceblue;
+    background-color: black;
+}
+.td_38 {
+    color: aqua;
+    background-color: blueviolet;
+}
+.td_39 {
+    color: red;
+    background-color: blue;
+}
+.td_40 {
+    color: aqua;
+    background-color: blueviolet;
+}
+.td_41{
+    color:black;
+    background-color: red;
+}
+.td_42{
+    color: black;
+    background-color: green;
+}
+.td_43{
+    color: black;
+    background-color: blue;
+}
+.td_44{
+    color: blue;
+    background-color: yellow;
+}
+.td_45{
+    color: #000;
+    background-color: aqua;
+}
+
+.Elyor {
+    background-color: rgb(92, 197, 82);
+}
+.Elyorbek{
+    width:400px;
+  height:400px;
+  text-align:center;
+}
+.login{
+    color: white;
+    background-color: rgb(241, 0, 0);
+}
+
+
+.ota {
+    display: flex;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    border: 0;
+    text-decoration: none;
+    outline: 0;
+}
+.ota .ona {
+    border: 2px solid rgb(0, 0, 0);
+    margin: 0 auto;
+    padding: 150px 50px 50px 50px;
+}
